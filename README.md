@@ -12,14 +12,25 @@ This is one of my research works. Basically there are two types of errors/uncert
 
 **Performance: Input Driven Error Manifold Mapping and Training**
 
-| Ouput Dimension | Pearson Correlation | Spearman Correlation |
-|---|---|---|
-| max stress von mises error | 0.89 | 0.88 |
-| max deformation error | 0.53 | 0.41 |
-| mode 1 frequency error | 0.97 | 0.90 |
-| mode 2 frequency error | 0.99 | 0.92 |
-| mode 3 frequency error | 0.95 | 0.94 |
-| mode 4 frequency error | 0.97 | 0.95 |
+|    | target               |   spearman_rho |   spearman_p |   pearson_rho |   pearson_p |
+|---:|:---------------------|---------------:|-------------:|--------------:|------------:|
+|  0 | max_stress_von_mises |       0.55966  |  4.70303e-17 |      0.604477 | 2.59739e-20 |
+|  1 | max_deformation      |       0.668977 |  5.16533e-26 |      0.56416  | 2.32979e-17 |
+|  2 | mode_1_freq          |       0.518157 |  1.90859e-14 |      0.627042 | 3.72426e-22 |
+|  3 | mode_2_freq          |       0.562323 |  3.10742e-17 |      0.741019 | 2.37323e-34 |
+|  4 | mode_3_freq          |       0.304623 |  1.92661e-05 |      0.562306 | 3.11574e-17 |
+|  5 | mode_4_freq          |       0.522931 |  9.96604e-15 |      0.614424 | 4.17021e-21 |
+
+**Performance: Ensemble Neural Network Member Variance Based Error Indication**
+
+|    | target               |   spearman_rho |   spearman_p |   pearson_rho |   pearson_p |
+|---:|:---------------------|---------------:|-------------:|--------------:|------------:|
+|  0 | max_stress_von_mises |       0.427417 |  3.95183e-14 |      0.562216 | 3.10351e-25 |
+|  1 | max_deformation      |       0.514241 |  1.04489e-20 |      0.586086 | 8.94822e-28 |
+|  2 | mode_1_freq          |       0.354923 |  6.4788e-10  |      0.47835  | 9.25516e-18 |
+|  3 | mode_2_freq          |       0.270095 |  3.58433e-06 |      0.361286 | 3.03233e-10 |
+|  4 | mode_3_freq          |       0.448637 |  1.43741e-15 |      0.43913  | 6.52791e-15 |
+|  5 | mode_4_freq          |       0.199645 |  0.000684367 |      0.274802 | 2.38044e-06 |
 
 
 #### [Mechanical Design Optimization Framework](https://github.com/Aniruddh5502/mechanical-design-optimization-framework) | *Probabilistic Surrogate Modeling*
